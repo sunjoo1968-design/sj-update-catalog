@@ -36,15 +36,15 @@
     {
       "Name": "SJ-Multiview",
       "Repo": "sunjoo1968-design/obs-multiview-plus",
-      "Version": "0.9.0",
-      "Tag": "obs-link-multiview-v0.9.0",
-      "Asset": "SJ-Multiview-v0.9.0-OBS33-win64.zip",
-      "Hash": "49C8A9E82256FF5D2158C38741EDA4E37A132DA821B832332F8C4F260B05AAFA",
-      "Download": "https://github.com/sunjoo1968-design/obs-multiview-plus/releases/download/obs-link-multiview-v0.9.0/SJ-Multiview-v0.9.0-OBS33-win64.zip",
-      "Date": "2026-12-17",
-      "Notes": "## SJ-Multiview v0.9.0\n\n### 주요 변경\n레이아웃 비율에 맞춘 창 모드와 화면 높이 맞춤을 제공합니다. 세로 화면에서도 메뉴를 자동으로 숨기거나 직접 접고 펼 수 있습니다.\n\n### 설치 및 사용 시 주의사항\nWindows x64 · OBS 33 전용입니다. 장면 모음과 설정을 백업하고 OBS를 종료한 후 ZIP의 설치 안내를 따르세요.\n\n기존 레이아웃을 유지합니다. 보조 모니터에서 창 모드와 전체 화면을 각각 확인하세요.\n\nSunjooAn · v0.9.0\n\n[이전 버전 변경 이력](https://github.com/sunjoo1968-design/obs-multiview-plus/blob/main/CHANGELOG.md)",
-      "Dll": "6743D1D359C37F7FF2A2F218C42EE3EF9B6326FEFB96953D99BC275930152658",
-      "Stamp": 1797494864,
+      "Version": "1.0.0",
+      "Tag": "obs-link-multiview-v1.0.0",
+      "Asset": "SJ-Multiview-v1.0.0-OBS33-win64.zip",
+      "Hash": "2A9CD4FA93534AF8C000677A62C7DE058CE91BEC4AB56C5936169551C2CD9E2E",
+      "Download": "https://github.com/sunjoo1968-design/obs-multiview-plus/releases/download/obs-link-multiview-v1.0.0/SJ-Multiview-v1.0.0-OBS33-win64.zip",
+      "Date": "2026-12-18",
+      "Notes": "## SJ-Multiview v1.0.0\n\n### 신규 기능 및 개선·수정\n모니터 분리 시 위치와 크기를 기억하고 같은 이름의 화면이 연결되면 일반 창 위치를 복원합니다. 타일 창 핸들이 바뀌면 OBS 디스플레이를 다시 생성합니다. 가로·세로 영상 맞춤과 배율 변경 처리를 개선하고 세로 화면의 동일 소스 렌더링 공유 범위를 확대했습니다.\n\n### 설치 및 설정 호환\nOBS Studio 33을 종료하고 SJ-Manager에서 업데이트하거나 ZIP의 설치 안내를 따르세요. 기존 설정과 장면 모음을 백업한 뒤 테스트 장면에서 먼저 확인하세요.\n\n### 알려진 제한\n100·125·150% 배율의 화면 맞춤 계산은 자동 검사로 확인합니다. 실제 모니터 탈착, 독 반복 개폐 및 GPU 부하 변화는 장치별 확인이 필요합니다.\n\nSunjooAn · v1.0.0\n\n[이전 버전 변경 이력](https://github.com/sunjoo1968-design/obs-multiview-plus/blob/main/CHANGELOG.md)",
+      "Dll": "8EBCDA609F6BF1A9B493A18F5739FA7BAB039628DC199274D2F2FDD050181DD7",
+      "Stamp": 1797594395,
       "Required": [
         "data/manifest.json"
       ]
