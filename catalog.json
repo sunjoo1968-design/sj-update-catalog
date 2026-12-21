@@ -1647,13 +1647,13 @@
     {
       "Name": "SJ-Controller Pro",
       "Repo": "sunjoo1968-design/source-toggler",
-      "Version": "2.2.4",
-      "Tag": "streamdeck-pro-v2.2.4",
+      "Version": "2.2.5",
+      "Tag": "streamdeck-pro-v2.2.5",
       "Asset": "com.sunjooan.sj-controller.streamDeckPlugin",
-      "Hash": "0C573A5BB5EC58140DEE17E2362EF134B24078832AAC6E561DEA6EC4E67D097D",
-      "Download": "https://github.com/sunjoo1968-design/source-toggler/releases/download/streamdeck-pro-v2.2.4/com.sunjooan.sj-controller.streamDeckPlugin",
+      "Hash": "90D0AE833EDE41AB868D1E6500FC652E449295D0A0B440F2B298CD1C9E39929E",
+      "Download": "https://github.com/sunjoo1968-design/source-toggler/releases/download/streamdeck-pro-v2.2.5/com.sunjooan.sj-controller.streamDeckPlugin",
       "Date": "2026-12-21",
-      "Notes": "## SJ-Controller Pro v2.2.4\n\nATEM 매크로 → 대기 → OBS 소스 표시 복합 키의 배경색을 수정했습니다. 실행 중에는 파란색, 실행을 마치고 소스가 표시되면 빨간색, 숨기면 기존 배경색으로 돌아갑니다. OBS에서 직접 표시 상태를 바꿔도 반영합니다. 연결 끊김 경고와 기존 키 설정은 유지됩니다.\n\nSunjooAn · Windows x64 · OBS 33 · Stream Deck 6.9+\r\n",
+      "Notes": "## SJ-Controller Pro v2.2.5\n\n같은 장면과 그룹을 사용하는 여러 키가 OBS 조회 결과를 공유합니다. PGM·PVW 전환, 소스 표시와 숨김, 음소거를 이벤트로 갱신하고 누락에 대비해 약 3초마다 상태를 다시 확인합니다. 키를 눌렀을 때의 제어 요청과 표시용 상태는 분리했습니다. 기존 버튼 ID, 설정, 복합 동작 순서와 연결 끊김 표시를 유지합니다.\n\n모의 OBS에서 같은 장면의 소스 키 30개를 5회 연속 갱신할 때 장면 항목 목록 요청이 150회에서 1회로 줄었습니다. 32개 키 상태 갱신은 추가 요청 없이 약 20ms가 걸렸습니다. 실물 장비의 부하와 반응 시간은 환경에 따라 다릅니다. 방송 종료 후 업데이트하고 사전 점검하세요.\n\nSunjooAn · Windows x64 · OBS 33 · Stream Deck 6.9+\r\n",
       "Dll": "",
       "Stamp": 0,
       "Required": []
