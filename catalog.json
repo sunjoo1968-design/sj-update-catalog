@@ -20,15 +20,15 @@
     {
       "Name": "SJ-Controller",
       "Repo": "sunjoo1968-design/source-toggler",
-      "Version": "1.3.1",
-      "Tag": "obs33-controller-v1.3.1",
-      "Asset": "SJ-Controller-v1.3.1-OBS33-win64.zip",
-      "Hash": "4BBDB18527BBB5E7E55F4E4E5104428880BFEDBEF66BF9BE6B298B1BC42CC8FF",
-      "Download": "https://github.com/sunjoo1968-design/source-toggler/releases/download/obs33-controller-v1.3.1/SJ-Controller-v1.3.1-OBS33-win64.zip",
+      "Version": "1.3.2",
+      "Tag": "obs33-controller-v1.3.2",
+      "Asset": "SJ-Controller-v1.3.2-OBS33-win64.zip",
+      "Hash": "7FBDB956CB3B4BEA4469818F0232D116D8027B72A0B6F3FD14B30C5BDB74B4F9",
+      "Download": "https://github.com/sunjoo1968-design/source-toggler/releases/download/obs33-controller-v1.3.2/SJ-Controller-v1.3.2-OBS33-win64.zip",
       "Date": "2026-12-23",
-      "Notes": "## SJ-Controller v1.3.1 · SunjooAn\n\nOBS 33 스튜디오 모드에서 카메라 입력 장면의 PNG CG 표시·위치를 변경할 때 전환 전 이미지 재로딩을 줄였습니다. ME1 입력 선택 후 준비 요청을 모아서 처리하고, 프로그램용 장면에는 별도의 배치와 비공개 이미지 복사본을 사용합니다. 설정 형식과 Stream Deck Pro 2.2.5는 그대로입니다.\n\n출력 생성 시 시스템 가용 메모리 4GiB 이상이면 이미지 캐시의 픽셀 용량 상한은 320MiB, 그 외에는 128MiB입니다. 그룹·중첩 장면·항목 전환 등은 기존 OBS 복제 경로를 유지합니다. 캐시 한도 초과, 첫 로드, 필터 적용, 파일 교체 시 추가 시간이 걸릴 수 있습니다.\n\nOBS 33.0.3 분리 시험에서 카메라 대체 입력 4개로 복제 전환 1,200회, CG 표시·위치 독립성 및 종료 시 소스 정리를 확인했습니다. 실제 Stream Deck과 방송 장비의 전체 지연은 별도 현장 확인이 필요합니다. OBS 종료 후 SJ-Manager에서 업데이트하세요.",
-      "Dll": "91DCA7285807B40C7BE5FD0B6B97D9606119A30E2000A3A819CF190108FE74A7",
-      "Stamp": 1798008243,
+      "Notes": "## SJ-Controller v1.3.2\n\nSunjooAn · OBS Studio 33\n\n- ME1 카메라 입력의 중첩 장면과 그룹 내부까지 PNG를 미리 준비하고, 같은 이미지의 비공개 복사본을 재사용합니다.\n- 전환마다 장면과 그룹의 배치·표시 상태는 별도로 유지합니다. 프리뷰에서 PNG 소스의 파일 경로를 바꿔도 기존 프로그램 복사본은 유지됩니다.\n- 설정 형식과 Stream Deck Pro 2.2.5는 유지합니다. OBS 종료 후 SJ-Manager에서 업데이트하세요.\n- OBS 33.0.3 분리 시험에서 PNG 3장 자막 장면의 카메라 2 복제 평균은 1.3.1 약 201ms에서 1.3.2 약 1.22ms로 줄었습니다. 그룹 단독은 기존 원본 공유 방식 0.71ms에서 이미지 분리 후 1.20ms입니다. 직접 배치·중첩·그룹·공유 장면 각 1,200회 시험에서 종료 시 잔여 소스 0개를 확인했습니다.\n- 캐시 한도 초과, 필터, 항목 전환, 첫 로드 등에서는 추가 지연이 있을 수 있습니다. 실물 Stream Deck 입력부터 송출 프레임까지의 시간은 현장 확인이 필요합니다.",
+      "Dll": "06FD964D3BFE9FB4F011F384A55589158AD634BB93D7231F0846851C34F301AD",
+      "Stamp": 1798009167,
       "Required": [
         "data/manifest.json"
       ]
