@@ -20,15 +20,15 @@
     {
       "Name": "SJ-Controller",
       "Repo": "sunjoo1968-design/source-toggler",
-      "Version": "1.3.0",
-      "Tag": "obs33-controller-v1.3.0",
-      "Asset": "SJ-Controller-v1.3.0-OBS33-win64.zip",
-      "Hash": "984E196154F64E6C3B9C311FD5E4D79E80BBFF3BF368EB339B29B659F162A2BC",
-      "Download": "https://github.com/sunjoo1968-design/source-toggler/releases/download/obs33-controller-v1.3.0/SJ-Controller-v1.3.0-OBS33-win64.zip",
-      "Date": "2026-12-18",
-      "Notes": "## SJ-Controller v1.3.0\n\n### 신규 기능 및 개선·수정\n모든 ME의 누락·중복 입력과 기준 장면 문제를 적용 전에 표시합니다. 카메라 번호 손잡이의 드롭 범위와 별칭 편집을 개선했습니다. ME2 이후에는 원본 크기 옵션으로 회전·반전·자르기와 함께 확대율 및 바운딩 박스를 동기화할 수 있습니다. 전체 적용 시 프로그램 카메라 유지 기능을 보존하고 일부 ME에 새 요청이 들어와도 나머지 ME의 대기 전환을 유지합니다.\n\n### 설치 및 설정 호환\nOBS Studio 33을 종료하고 SJ-Manager에서 업데이트하거나 ZIP의 설치 안내를 따르세요. 기존 설정과 장면 모음을 백업한 뒤 테스트 장면에서 먼저 확인하세요.\n\n### 알려진 제한\n기존 배치 보존을 위해 원본 크기 동기화는 기본적으로 꺼져 있습니다. 중첩 그룹을 비균일 확대하고 회전시킨 경우에는 실제 구도를 확인하세요.\n\nSunjooAn · v1.3.0\n\n[이전 버전 변경 이력](https://github.com/sunjoo1968-design/source-toggler/blob/main/CHANGELOG.md)",
-      "Dll": "4B32A90CC598EA2825237DD4C97CBF508AEC052A8ABA3ECC114B07B7F6439DDB",
-      "Stamp": 1797594236,
+      "Version": "1.3.1",
+      "Tag": "obs33-controller-v1.3.1",
+      "Asset": "SJ-Controller-v1.3.1-OBS33-win64.zip",
+      "Hash": "4BBDB18527BBB5E7E55F4E4E5104428880BFEDBEF66BF9BE6B298B1BC42CC8FF",
+      "Download": "https://github.com/sunjoo1968-design/source-toggler/releases/download/obs33-controller-v1.3.1/SJ-Controller-v1.3.1-OBS33-win64.zip",
+      "Date": "2026-12-23",
+      "Notes": "## SJ-Controller v1.3.1 · SunjooAn\n\nOBS 33 스튜디오 모드에서 카메라 입력 장면의 PNG CG 표시·위치를 변경할 때 전환 전 이미지 재로딩을 줄였습니다. ME1 입력 선택 후 준비 요청을 모아서 처리하고, 프로그램용 장면에는 별도의 배치와 비공개 이미지 복사본을 사용합니다. 설정 형식과 Stream Deck Pro 2.2.5는 그대로입니다.\n\n출력 생성 시 시스템 가용 메모리 4GiB 이상이면 이미지 캐시의 픽셀 용량 상한은 320MiB, 그 외에는 128MiB입니다. 그룹·중첩 장면·항목 전환 등은 기존 OBS 복제 경로를 유지합니다. 캐시 한도 초과, 첫 로드, 필터 적용, 파일 교체 시 추가 시간이 걸릴 수 있습니다.\n\nOBS 33.0.3 분리 시험에서 카메라 대체 입력 4개로 복제 전환 1,200회, CG 표시·위치 독립성 및 종료 시 소스 정리를 확인했습니다. 실제 Stream Deck과 방송 장비의 전체 지연은 별도 현장 확인이 필요합니다. OBS 종료 후 SJ-Manager에서 업데이트하세요.",
+      "Dll": "91DCA7285807B40C7BE5FD0B6B97D9606119A30E2000A3A819CF190108FE74A7",
+      "Stamp": 1798008243,
       "Required": [
         "data/manifest.json"
       ]
