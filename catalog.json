@@ -20,15 +20,15 @@
     {
       "Name": "SJ-Controller",
       "Repo": "sunjoo1968-design/source-toggler",
-      "Version": "1.3.2",
-      "Tag": "obs33-controller-v1.3.2",
-      "Asset": "SJ-Controller-v1.3.2-OBS33-win64.zip",
-      "Hash": "7FBDB956CB3B4BEA4469818F0232D116D8027B72A0B6F3FD14B30C5BDB74B4F9",
-      "Download": "https://github.com/sunjoo1968-design/source-toggler/releases/download/obs33-controller-v1.3.2/SJ-Controller-v1.3.2-OBS33-win64.zip",
-      "Date": "2026-12-23",
-      "Notes": "## SJ-Controller v1.3.2\n\nSunjooAn · OBS Studio 33\n\n- ME1 카메라 입력의 중첩 장면과 그룹 내부까지 PNG를 미리 준비하고, 같은 이미지의 비공개 복사본을 재사용합니다.\n- 전환마다 장면과 그룹의 배치·표시 상태는 별도로 유지합니다. 프리뷰에서 PNG 소스의 파일 경로를 바꿔도 기존 프로그램 복사본은 유지됩니다.\n- 설정 형식과 Stream Deck Pro 2.2.5는 유지합니다. OBS 종료 후 SJ-Manager에서 업데이트하세요.\n- OBS 33.0.3 분리 시험에서 PNG 3장 자막 장면의 카메라 2 복제 평균은 1.3.1 약 201ms에서 1.3.2 약 1.22ms로 줄었습니다. 그룹 단독은 기존 원본 공유 방식 0.71ms에서 이미지 분리 후 1.20ms입니다. 직접 배치·중첩·그룹·공유 장면 각 1,200회 시험에서 종료 시 잔여 소스 0개를 확인했습니다.\n- 캐시 한도 초과, 필터, 항목 전환, 첫 로드 등에서는 추가 지연이 있을 수 있습니다. 실물 Stream Deck 입력부터 송출 프레임까지의 시간은 현장 확인이 필요합니다.",
-      "Dll": "06FD964D3BFE9FB4F011F384A55589158AD634BB93D7231F0846851C34F301AD",
-      "Stamp": 1798009167,
+      "Version": "1.3.3",
+      "Tag": "obs33-controller-v1.3.3",
+      "Asset": "SJ-Controller-v1.3.3-OBS33-win64.zip",
+      "Hash": "385EF5068E694331E102914E5BF0488457DD5B64BF79C59F1FA76AB85B5F99BE",
+      "Download": "https://github.com/sunjoo1968-design/source-toggler/releases/download/obs33-controller-v1.3.3/SJ-Controller-v1.3.3-OBS33-win64.zip",
+      "Date": "2026-12-31",
+      "Notes": "## SJ-Controller v1.3.3\n\nSunjooAn · OBS Studio 33 · Windows x64\n\n- 자막 장면에 표시·숨김 전환을 설정해도 캐시 대상 PNG를 다시 사용할 수 있도록 개선했습니다. 전환 효과와 지속 시간, 표시 상태, 위치는 프로그램 복사본에 별도로 유지합니다.\n- OBS 33.0.3 격리 시험에서 1080×1920 시험용 PNG 5장과 표시·숨김 페이드 각 200ms를 사용했습니다. 카메라 2 복제 구간 평균은 1.3.2에서 95.86ms(30회), 1.3.3에서 0.55ms(5,000회)였습니다. 총 10,000회 교차 전환 후 잔여 소스는 0개였습니다.\n- 직접 배치, 그룹, 공유 중첩 장면, 전환 효과가 없는 장면도 각각 1,200회 검사했습니다. 실제 방송 자막이나 Stream Deck 키 입력부터 송출까지의 지연은 측정하지 않았습니다. 최초 로드, 필터, 캐시 한도 초과 시 추가 지연이 있을 수 있습니다.\n- OBS를 종료하고 SJ-Manager에서 업데이트하세요. 수동 설치 시 ZIP의 plugins/sj-controller 폴더를 사용하세요. 기존 설정과 키 배정은 유지되며 SJ-Controller Pro 2.2.6은 변경하지 않았습니다.",
+      "Dll": "59F395C6551C70968F5937F0AFBD98652358210E5007AA251D7A85841B995884",
+      "Stamp": 1798713013,
       "Required": [
         "data/manifest.json"
       ]
