@@ -1596,15 +1596,15 @@
     {
       "Name": "SJ-Media Cue",
       "Repo": "sunjoo1968-design/sunjoo-media-cue-control",
-      "Version": "0.9.1",
-      "Tag": "v0.9.1-sj1",
-      "Asset": "SJ-Media-Cue-v0.9.1-OBS33-win64-sj1.zip",
-      "Hash": "4DCD352BC1F12A6E5EFB0D87EA3926D5ADAA3220C9A8BBC7F7CE907A409E99E0",
-      "Download": "https://github.com/sunjoo1968-design/sunjoo-media-cue-control/releases/download/v0.9.1-sj1/SJ-Media-Cue-v0.9.1-OBS33-win64-sj1.zip",
-      "Date": "2026-12-18",
-      "Notes": "## SJ-Media Cue v0.9.1\n\n### 주요 변경\n목록을 갱신할 때 보고 있던 소스를 기준으로 스크롤 위치를 유지합니다. 필터 적용·제거 버튼을 목록 아래에 크게 배치했습니다.\n\n### 설치 및 사용 시 주의사항\nWindows x64 · OBS 33 전용입니다. 장면 모음과 설정을 백업하고 OBS를 종료한 후 ZIP의 설치 안내를 따르세요.\n\n선택 개수와 처리 결과를 표시합니다. 재생 옵션은 처음에 접혀 있고 ‘재생 옵션 적용’은 체크하지 않은 항목까지 원본에 반영합니다. 필터 추가에는 ‘＋ 필터 적용’을 사용하세요.\n\nSunjooAn · v0.9.1\n\n[이전 버전 변경 이력](https://github.com/sunjoo1968-design/sunjoo-media-cue-control/blob/main/CHANGELOG.md)",
-      "Dll": "903F4AA33A42A67C8DB9CD87C952D8BBA0EFA30E0DF75C0685D13795E4504FFC",
-      "Stamp": 1797585384,
+      "Version": "1.0.0",
+      "Tag": "v1.0.0",
+      "Asset": "SJ-Media-Cue-v1.0.0-OBS33-win64.zip",
+      "Hash": "1FE185F95B4F98A561D736A505E8D94291B3267D1ADAF849BBE778D8D174A47B",
+      "Download": "https://github.com/sunjoo1968-design/sunjoo-media-cue-control/releases/download/v1.0.0/SJ-Media-Cue-v1.0.0-OBS33-win64.zip",
+      "Date": "2027-01-01",
+      "Notes": "## SJ-Media Cue v1.0.0\n\n- 장면 모음별 재생 목록 저장·복원, 순서 조정, 중복 방지 및 누락 파일 확인\n- 도크를 열어 둔 상태에서 다음 영상의 첫 화면 준비 및 수동 선택 준비 지원\n- 로컬 영상의 IN 지점을 반영하고 첫 화면 캐시와 작업 스레드를 공유합니다. 장면 전환과 재생은 운영자가 제어합니다.\n\nOBS Studio 33 · Windows x64. OBS 종료 후 SJ-Manager에서 업데이트하세요.",
+      "Dll": "753A23E0CDB093448EDA69B4A24478F4D7BB604EEEE6F6D6982F01DF0B9B3C47",
+      "Stamp": 1798772410,
       "Required": [
         "data/manifest.json"
       ]
